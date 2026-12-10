@@ -1,8 +1,6 @@
 [tools]
 hugo = "0.171.1"
 "github:sass/dart-sass" = "1"
-lychee = "0.24.2"
-uv = "0.12"
 
 [vars]
 source_dir = "."
@@ -17,6 +15,7 @@ run = "rm -rf {{vars.source_dir}}/{{vars.build_dir}} || true"
 
 [tasks.events-fetch]
 description = "Fetch the public events calendar and regenerate events JSON (for local testing)"
+tools = { uv = "0.12" }
 run = "./scripts/ics_to_data.py '{{vars.events_ics_url}}' '{{vars.event_json_path}}'"
 
 [tasks.build]
@@ -45,6 +44,7 @@ run = "hugo -s {{vars.source_dir}} server"
 [tasks.linkcheck]
 depends = ["build-root"]
 description = "Check for broken links using lychee"
+tools = { lychee = "0.24.2" }
 run = '''
 lychee \
   --max-concurrency 5 --cache --max-cache-age 1d --timeout 10 --max-retries 1 \
