@@ -13,11 +13,11 @@
         {{- with try (resources.GetRemote $url) }}
           {{- with .Err }}
             {{- errorf "%s" . }}
+          {{- else with .Value }}
+            {{- $data = . | transform.Unmarshal }}
           {{- else }}
-            {{- $data = .Value | transform.Unmarshal }}
+            {{- errorf "Unable to get remote resource %q" $url }}
           {{- end }}
-        {{- else }}
-          {{- errorf "Unable to get remote resource %q" $url }}
         {{- end }}
 
         {{- with $data }}
