@@ -447,7 +447,7 @@ details.event-details {
     }
   }
 
-  > div {
+  >div {
     font-size: smaller;
   }
 
@@ -485,6 +485,10 @@ details.event-details {
       &.permalink {
         font-size: small;
       }
+    }
+
+    ul, ol {
+      margin-bottom: .5rem;
     }
   }
 

@@ -25,7 +25,7 @@
     {{- end }}{{ end }}
     {{- /*  Event description */}}
     <div class="event-description">
-      {{ .description | markdownify }}
+      {{ with .description_html }}{{ . | safeHTML }}{{ else }}{{ .description | markdownify }}{{ end }}
       <p class="permalink"><a href="#{{ .slug }}">🔗 Permalink</a></p>
     </div>
 

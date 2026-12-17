@@ -45,6 +45,13 @@ def slugify(summary: str, start: str) -> str:
     return f"{start[:10]}-{base}"
 
 
+def html_description(component) -> str:
+    """Return the HTML body of X-ALT-DESC (as sent by Nextcloud), or "" if absent."""
+    html = str(component.get("X-ALT-DESC", ""))
+    # shortcut: regex unwrap of the <html><body> envelope, fine for Nextcloud's output
+    return re.sub(r"(?is)^\s*<html>\s*<body>|</body>\s*</html>\s*$", "", html).strip()
+
+
 def main() -> None:
     if len(sys.argv) != 3:
         sys.exit(f"Usage: {sys.argv[0]} <ics-url> <output-json-path>")
@@ -60,6 +67,8 @@ def main() -> None:
 
     events = []
     for component in occurrences:
+        if str(component.get("STATUS", "")).upper() == "CANCELLED":
+            continue
         start, all_day = to_iso(component["DTSTART"].dt)
         end, _ = (
             to_iso(component["DTEND"].dt)
@@ -76,6 +85,7 @@ def main() -> None:
                 "slug": slugify(summary, start),
                 "summary": summary,
                 "description": str(component.get("DESCRIPTION", "")),
+                "description_html": html_description(component),
                 "location": str(component.get("LOCATION", "")),
                 "start": start,
                 "end": end,
