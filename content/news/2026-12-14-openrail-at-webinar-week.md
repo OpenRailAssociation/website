@@ -10,6 +10,6 @@ On 2 November, at the Eclipse Foundation's OCX Webinar Week, Max Mehl introduced
 
 He briefly outlined the history of the Association, the first Open Source organisation focused on the specific needs of the railway sector and open to all sector stakeholders and academia. He presented selected projects and explained how they progress from an easy start with a pull request through several maturity stages to production-ready, recommended projects.
 
-![Screenshot of the OCX Webinar Week recording showing Max Mehl and the slide "OpenRail Incubation Process"](images/news/openrail-at-webinar-week-2026-incubation.png "Max Mehl presenting the OpenRail incubation process at the OCX Webinar Week")
+![Max Mehl presenting the slide "OpenRail Incubation Process" at the OCX Webinar Week](images/news/openrail-at-webinar-week-2026-incubation.png "The OpenRail incubation process, presented at the OCX Webinar Week")
 
 For an impression of the talk, please feel free to watch the [recording on YouTube](https://www.youtube.com/watch?v=U560wkRr_hc).
