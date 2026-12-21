@@ -46,4 +46,4 @@ Upcoming events are listed on our community page. [Read more]({{< relurl "commun
 OpenRail is built by its community, and this newsletter is too.
 
 - Subscribe to our [mailing list](https://lists.openrailassociation.org/postorius/lists/general.lists.openrailassociation.org/)
-- Follow us on [LinkedIn](https://www.linkedin.com/company/openrailassociation/) and [Mastodon](https://floss.social/@openrail)
+- Follow us on [LinkedIn](https://www.linkedin.com/company/openrailassociation/) and [Mastodon](https://mstdn.social/@openrail)
