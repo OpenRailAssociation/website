@@ -26,7 +26,7 @@ You are welcome to join the OpenRail mailing list for general discussions and an
 
 To sign up, please visit the [OpenRail mailing list page](https://lists.openrailassociation.org/postorius/lists/general.lists.openrailassociation.org/) and enter your email address. You will receive a confirmation email to complete the subscription process.
 
-You will also find us on [LinkedIn](https://www.linkedin.com/company/openrailassociation/), [Mastodon](https://floss.social/@openrail), and [GitHub](https://github.com/OpenRailAssociation). Follow us on these platforms to stay updated on recent developments.
+You will also find us on [LinkedIn](https://www.linkedin.com/company/openrailassociation/), [Mastodon](https://mstdn.social/@openrail), and [GitHub](https://github.com/OpenRailAssociation). Follow us on these platforms to stay updated on recent developments.
 
 ### Join as a member {#membership}
 
