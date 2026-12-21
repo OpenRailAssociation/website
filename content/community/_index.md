@@ -9,7 +9,7 @@ Depending on your areas of interest and capabilities, there are several ways to 
 
 ### Community Events {#events}
 
-We regularly hosts events and participates in conferences and fairs to bring together projects, experts, and interested parties. These events provide the perfect opportunity to get to know the community, learn about the latest developments, and contribute to the OpenRail ecosystem.
+We regularly host events and participate in conferences and fairs to bring together projects, experts, and interested parties. These events provide the perfect opportunity to get to know the community, learn about the latest developments, and contribute to the OpenRail ecosystem.
 
 View all events on the [web calendar]({{< event-links "web" >}}) or download the [iCalendar/ICS file]({{< event-links "ics" >}}).
 
