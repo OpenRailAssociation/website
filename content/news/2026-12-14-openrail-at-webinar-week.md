@@ -2,8 +2,8 @@
 title: "OpenRail Association at OCX Webinar Week: Open Source Collaboration for Rail"
 date: 2026-11-20
 image:
-  src: images/alexander-popov-I0_UBfHbnkI-unsplash.jpg
-  alt: "Railway tracks and trains at a station at sunset"
+  src: images/news/ocx-webinar-week-logo.png
+  alt: "OCX Webinar Week logo"
 ---
 
 On 2 November, at the Eclipse Foundation's OCX Webinar Week, Max Mehl introduced the OpenRail Association and how it transforms collaboration in the railway sector with Open Source. He explained why traditional forms of cooperation are often lengthy and costly, and how Open Source can accelerate innovation, increase efficiency and strengthen independence and interoperability.
