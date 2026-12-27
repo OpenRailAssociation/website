@@ -1,5 +1,5 @@
 [tools]
-hugo = "0.173.0"
+hugo = "0.173.1"
 "github:sass/dart-sass" = "1"
 
 [vars]
