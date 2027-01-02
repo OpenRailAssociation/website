@@ -8,6 +8,8 @@ This brand guide defines the visual identity of the OpenRail Association. It ens
 
 The OpenRail Association logo is available in three layouts, each in color, noir (black), and blanc (white) variants. All logo files have a transparent background.
 
+Where it fits the layout and design of the material where the logo is used, we prefer the square version over the wide version and the color version over the monochrome versions.
+
 #### Square format
 
 For social media, icons, and square placements. Logo mark above, text below.
